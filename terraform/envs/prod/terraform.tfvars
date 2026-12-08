@@ -1,0 +1,15 @@
+environment          = "prod"
+aws_region           = "eu-west-1"
+vpc_cidr             = "10.40.0.0/16"
+api_desired_count    = 2
+worker_desired_count = 2
+db_instance_class    = "db.t4g.small"
+db_multi_az          = true
+redis_multi_az       = true
+redis_node_type      = "cache.t4g.small"
+api_cpu              = 512
+api_memory           = 1024
+worker_cpu           = 512
+worker_memory        = 1024
+bnmb_gateway_ip      = "37.61.211.237"
+bnmb_network_cidrs   = ["192.168.14.0/24", "10.119.27.0/24"]

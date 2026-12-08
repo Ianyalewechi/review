@@ -1,0 +1,12 @@
+environment          = "uat"
+aws_region           = "eu-west-1"
+vpc_cidr             = "10.30.0.0/16"
+api_desired_count    = 1
+worker_desired_count = 1
+db_instance_class    = "db.t4g.small"
+db_multi_az          = false
+redis_node_type      = "cache.t4g.small"
+api_cpu              = 512
+api_memory           = 1024
+worker_cpu           = 512
+worker_memory        = 1024

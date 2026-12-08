@@ -1,0 +1,25 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/crash.log
+**/override.tf
+**/override.tf.json
+**/*_override.tf
+**/*_override.tf.json
+.terraform.lock.hcl
+
+# Saved plans can contain secret values from state
+*.tfplan
+*.tfplan.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# dotenv environment variable files
+.env
+*.env
+.env.*
+!.env.example
